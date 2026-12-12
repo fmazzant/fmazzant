@@ -20,6 +20,7 @@ Currently exploring **Flutter**.
 - [**TinyCsv**](https://github.com/fmazzant/TinyCsv) — fast CSV reading and writing, with ASP.NET Core support [![NuGet](https://img.shields.io/nuget/v/Mafesoft.TinyCsv?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.TinyCsv)
 - [**Localization**](https://github.com/fmazzant/Localization) — localization for WPF, .NET MAUI, Blazor and MVC [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Localization?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Localization)
 - [**AdvancedWebView**](https://github.com/fmazzant/AdvancedWebView) — .NET MAUI web view with a JavaScript bridge [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Maui.AdvancedWebView?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Maui.AdvancedWebView)
+- [**PdfViewer**](https://github.com/fmazzant/PdfViewer) — cross-platform PDF viewer for .NET MAUI, with a page thumbnails panel [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Maui.PdfViewer?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Maui.PdfViewer)
 - [**PlainTextReport**](https://github.com/fmazzant/PlainTextReport) — plain text reports from a collection of objects [![NuGet](https://img.shields.io/nuget/v/Mafesoft.PlainTextReport?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.PlainTextReport)
 - [**VimeoClient**](https://github.com/fmazzant/VimeoClient) — client for the Vimeo API [![NuGet](https://img.shields.io/nuget/v/Mafesoft.VimeoClient?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.VimeoClient)
 
@@ -32,7 +33,7 @@ Currently exploring **Flutter**.
 | Waste management app | Android | .NET MAUI |
 | Pharmaceutical company website — team lead, custom DNN modules, integration with an external system | Web | DNN |
 | Energy & gas customer app — meter self-reading, bills, top-ups, news | iOS, Android | Objective-C/Swift/Java |
-| Naval sector inspections — boarding/landing of semi-trailers, multi-gate (1,500 inspections/day), multi-terminal | Android | Xamarin |
+| Vessel inspections — boarding/landing of semi-trailers, multi-gate (1,500 inspections/day), multi-terminal | Android | Xamarin |
 | PDF & EPUB3 library for iPad — named one of the best Italian apps of 2013 by Digitalic | iPad | Objective-C |
 
 On most of these I covered analysis, development and project management.
