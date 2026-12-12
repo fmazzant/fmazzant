@@ -16,7 +16,7 @@ Currently exploring **Flutter**.
 .NET libraries on NuGet ([Mafesoft.*](https://www.nuget.org/profiles/fmazzant)):
 
 - [**RestClient**](https://github.com/fmazzant/RestClient) — fluent REST client with retry, refresh token and OpenTelemetry [![NuGet](https://img.shields.io/nuget/v/Mafesoft.RestClient?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.RestClient)
-- [**Ostrakon**](https://github.com/fmazzant/Ostrakon) — near-zero-config logging for Microsoft.Extensions.Logging: files, console and OpenTelemetry [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Logging.Ostrakon?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Logging.Ostrakon)
+- [**Ostrakon**](https://github.com/fmazzant/Ostrakon) — near-zero-config logging for Microsoft.Extensions.Logging [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Logging.Ostrakon?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Logging.Ostrakon)
 - [**TinyCsv**](https://github.com/fmazzant/TinyCsv) — fast CSV reading and writing, with ASP.NET Core support [![NuGet](https://img.shields.io/nuget/v/Mafesoft.TinyCsv?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.TinyCsv)
 - [**Localization**](https://github.com/fmazzant/Localization) — localization for WPF, .NET MAUI, Blazor and MVC [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Localization?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Localization)
 - [**AdvancedWebView**](https://github.com/fmazzant/AdvancedWebView) — .NET MAUI web view with a JavaScript bridge [![NuGet](https://img.shields.io/nuget/v/Mafesoft.Maui.AdvancedWebView?style=flat-square&label=nuget)](https://www.nuget.org/packages/Mafesoft.Maui.AdvancedWebView)
